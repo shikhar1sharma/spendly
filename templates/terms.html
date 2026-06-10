@@ -1,0 +1,103 @@
+{% extends "base.html" %}
+
+{% block title %}Terms and Conditions — Spendly{% endblock %}
+
+{% block head %}
+<style>
+    .terms-hero {
+        padding: 4rem 2rem 3rem;
+        max-width: var(--max-width);
+        margin: 0 auto;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .terms-hero .hero-title {
+        font-size: clamp(2rem, 4vw, 3rem);
+        margin-bottom: 0.5rem;
+    }
+
+    .terms-date {
+        font-size: 0.85rem;
+        color: var(--ink-faint);
+        margin-top: 0.5rem;
+    }
+
+    .terms-body {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 3rem 2rem 6rem;
+    }
+
+    .terms-section {
+        margin-bottom: 2.5rem;
+    }
+
+    .terms-section h2 {
+        font-family: var(--font-display);
+        font-size: 1.35rem;
+        color: var(--ink);
+        margin-bottom: 0.75rem;
+    }
+
+    .terms-section p {
+        font-size: 0.975rem;
+        color: var(--ink-muted);
+        line-height: 1.8;
+    }
+
+    .terms-divider {
+        border: none;
+        border-top: 1px solid var(--border-soft);
+        margin-bottom: 2.5rem;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+
+<div class="terms-hero">
+    <div class="hero-badge">Legal</div>
+    <h1 class="hero-title">Terms and Conditions</h1>
+    <p class="terms-date">Last updated: June 2026</p>
+</div>
+
+<div class="terms-body">
+
+    <div class="terms-section">
+        <h2>1. Acceptance of Terms</h2>
+        <p>By accessing or using Spendly, you agree to be bound by these Terms and Conditions. If you do not agree with any part of these terms, you may not use the service.</p>
+    </div>
+    <hr class="terms-divider">
+
+    <div class="terms-section">
+        <h2>2. Use of Service</h2>
+        <p>Spendly is a personal expense tracking tool intended for individual, non-commercial use. You agree to use the service only for lawful purposes and in a manner that does not infringe the rights of others. You are responsible for maintaining the confidentiality of your account credentials.</p>
+    </div>
+    <hr class="terms-divider">
+
+    <div class="terms-section">
+        <h2>3. User Data</h2>
+        <p>You retain ownership of all data you enter into Spendly. We do not sell or share your personal financial data with third parties. You are responsible for the accuracy of the data you provide. You may delete your account and associated data at any time.</p>
+    </div>
+    <hr class="terms-divider">
+
+    <div class="terms-section">
+        <h2>4. Limitations of Liability</h2>
+        <p>Spendly is provided "as is" without warranties of any kind. We are not liable for any inaccuracies in financial summaries, loss of data, or decisions made based on information displayed in the app. Use the service as a convenience tool, not as a substitute for professional financial advice.</p>
+    </div>
+    <hr class="terms-divider">
+
+    <div class="terms-section">
+        <h2>5. Changes to Terms</h2>
+        <p>We may update these Terms and Conditions from time to time. Continued use of Spendly after changes are posted constitutes your acceptance of the revised terms. We encourage you to review this page periodically.</p>
+    </div>
+    <hr class="terms-divider">
+
+    <div class="terms-section">
+        <h2>6. Contact</h2>
+        <p>If you have any questions about these terms, please reach out through the app's support channel.</p>
+    </div>
+
+</div>
+
+{% endblock %}
